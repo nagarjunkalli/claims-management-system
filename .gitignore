@@ -1,0 +1,30 @@
+# Maven / Java
+/target
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+
+# IDE
+.idea
+*.iml
+.project
+.classpath
+.settings/
+.vscode
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Frontend
+frontend/node_modules
+frontend/dist
+frontend/.eslintcache
+
+# Docker
+**/docker-compose.override.yml
+
+# Misc
+coverage
+
